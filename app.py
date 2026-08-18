@@ -15,7 +15,7 @@ st.title("🌱 Dry Bean Classification")
 st.write("Machine Learning based Dry Bean variety prediction")
 
 # Model folder
-MODEL_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "model"))
+MODEL_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "model"))
 
 # Load models
 models = {
